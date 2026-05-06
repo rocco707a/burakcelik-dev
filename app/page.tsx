@@ -20,10 +20,18 @@ export default function Page() {
       <h2 className="mt-12 mb-3 text-lg font-medium">Projects</h2>
       <div className="mb-8 space-y-4">
         <div className="border-l-2 border-gray-200 dark:border-gray-700 pl-4">
-          <h3 className="font-medium">Personal Trading Bot</h3>
+          <h3 className="font-medium">
+            <a
+              href="https://github.com/rocco707a/burakcelik-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-blue-500 transition-colors duration-200"
+            >
+              burakcelik.dev
+            </a>
+          </h3>
           <p className="text-sm text-gray-600 dark:text-gray-400">
-            A swing trading system I built and use with real capital. Modest
-            profits, real lessons.
+            A personal home base. Built and shipped in a weekend.
           </p>
         </div>
         <p className="text-sm italic text-gray-500">
