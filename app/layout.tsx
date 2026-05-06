@@ -6,19 +6,37 @@ import { Analytics } from '@vercel/analytics/react';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://next-mdx-blog.vercel.app'),
+  metadataBase: new URL('https://burakcelik.dev'),
   alternates: {
-    canonical: '/'
+    canonical: '/',
   },
   title: {
-    default: 'John Smith',
-    template: '%s | John Smith'
+    default: 'Burak Çelik, MD',
+    template: '%s | Burak Çelik',
   },
-  description: 'My portfolio, blog, and personal website.'
+  description:
+    'Dermatology resident building tools at the intersection of medicine and AI.',
+  openGraph: {
+    title: 'Burak Çelik, MD',
+    description:
+      'Dermatology resident building tools at the intersection of medicine and AI.',
+    url: 'https://burakcelik.dev',
+    siteName: 'Burak Çelik',
+    locale: 'en_US',
+    type: 'website',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  twitter: {
+    title: 'Burak Çelik, MD',
+    card: 'summary_large_image',
+  },
 };
 
 export default function RootLayout({
-  children
+  children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
@@ -39,10 +57,8 @@ export default function RootLayout({
 
 function Footer() {
   const links = [
-    { name: '@johnsmith', url: 'https://x.com/johnsmith' },
-    { name: 'youtube', url: 'https://www.youtube.com/@johnsmith' },
-    { name: 'linkedin', url: 'https://www.linkedin.com/in/johnsmith' },
-    { name: 'github', url: 'https://github.com/johnsmith' }
+    { name: '@md_build_public', url: 'https://x.com/md_build_public' },
+    { name: 'github', url: 'https://github.com/rocco707a' },
   ];
 
   return (
